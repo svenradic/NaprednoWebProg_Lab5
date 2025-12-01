@@ -1,0 +1,42 @@
+# Laravel & PHP
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+composer.lock
+phpunit.xml
+.phpunit.result.cache
+
+# Laravel environment
+.env
+.env.backup
+.env.*.local
+
+# IDE & OS
+/.idea/
+/.vscode/
+/nbproject/
+/*.sublime-workspace
+/*.sublime-project
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build / cache
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+
+# Ignore compiled assets (if using mix/vite build output)
+public/css/app.css
+public/js/app.js
+public/build/
+
+# Laravel telescope / horizon (ako ih koristiš)
+storage/telescope/*
+storage/horizon/*
